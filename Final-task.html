@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store Cart</title>
+    <link rel="stylesheet" href="./final-task.css">
+
+</head>
+
+<body>
+
+    <h1 ><u>Fake Store Products</u></h1>
+    <div class="top-section">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+
+        <div class="cart" onclick="toggleCart()">
+            🛒 Cart: <span id="cartCount">0</span>
+        </div>
+    </div>
+
+    <div class="categories">
+        <button onclick="filterCategory('all')">All</button>
+
+        <button onclick="filterCategory('electronics')">
+            Electronics
+        </button>
+
+        <button onclick="filterCategory('jewelery')">
+            Jewelery
+        </button>
+
+        <button onclick="filterCategory(`men's clothing`)">
+            Men's Clothing
+        </button>
+
+        <button onclick="filterCategory(`women's clothing`)">
+            Women's Clothing
+        </button>
+
+    </div>
+
+    <div id="message">Loading...</div>
+    <div class="products" id="products"></div>
+    <div class="total">
+        Total Price: $<span id="total">0</span>
+    </div>
+    <div class="cart-box" id="cartBox">
+        <div class="cart-header">
+            <h2>Cart Items</h2>
+            <button class="close-btn" onclick="toggleCart()">
+                X
+            </button>
+        </div>
+        <div class="cart-content">
+            <div id="cartItems"></div>
+        </div>
+        <div class="cart-footer">
+            <button class="buy-btn">
+                Buy Now
+            </button>
+        </div>
+    </div>
+    <script src="./final-task.js"></script>
+</body>
+
+</html>
